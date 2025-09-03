@@ -1,0 +1,15 @@
+[package]
+name = "test_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+futures = "0.3.31"
+rand = "0.8"
+tokio = { version = "1.46.1", features = ["full"] }
+tikv-jemallocator = { version = "0.6", features = ["profiling", "unprefixed_malloc_on_supported_platforms"] }
+axum = "0.7"
+jemalloc_pprof = "0.8.1"
+
+[profile.release]
+debug = true
