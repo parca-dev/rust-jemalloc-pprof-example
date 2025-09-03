@@ -21,3 +21,5 @@ parca --config-path=/path/to/parca.yaml
 ``` bash
 parca-debuginfo upload --store-address=localhost:7070 --insecure /path/to/target/debug/rust-jemalloc-pprof-example
 ```
+
+4. Visit `localhost:7070` in your browser.
